@@ -55,9 +55,9 @@ cp .env.example .env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
-DB_DATABASE=database_name
-DB_USERNAME=username
-DB_PASSWORD=password
+DB_DATABASE=api-rest
+DB_USERNAME=root
+DB_PASSWORD=
 
 - Genera la key:
 php artisan key:generate
@@ -80,17 +80,11 @@ Si el backend se ejecuta en otro puerto o dominio, modifica el archivo:
 PARA EL FRONTEND:
 
 - Clone el repositorio:
-git clone https://github.com/tu-usuario/Sprint5_API-REST_frontend.git
+git clone https://github.com/Cristhian-Valenci/Sprint5_API-REST_frontend.git
 cd cocktail-frontend
 
 - Instalar dependencias de Node:
 npm install
-
-- Instalar Tailwind CSS:
-npm install -D tailwindcss postcss autoprefixer
-
-- Inicializar Tailwind:
-npx tailwindcss init -p
 
 - Ejecutar el frontend
 npm run dev
